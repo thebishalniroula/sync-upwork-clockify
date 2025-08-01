@@ -1,0 +1,18 @@
+{
+  "name": "upwork-clockify-sync",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "get-project.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "axios": "^1.11.0",
+    "csv-parse": "^6.1.0",
+    "luxon": "^3.7.1",
+    "readline-sync": "^1.4.10"
+  }
+}
