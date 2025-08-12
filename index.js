@@ -1,8 +1,8 @@
-const readline = require("readline-sync");
-const { fetchWorkspaces } = require("./utils/get-workspace");
-const { fetchProjects } = require("./utils/get-projects");
-const { uploadEntries } = require("./utils/upload-entries");
-const { askCsvPath } = require("./utils/ask-csv-path");
+import readline from "readline-sync";
+import { fetchWorkspaces } from "./utils/get-workspace.js";
+import { fetchProjects } from "./utils/get-projects.js";
+import { uploadEntries } from "./utils/upload-entries.js";
+import { askCsvPath } from "./utils/ask-csv-path.js";
 
 async function main() {
   try {

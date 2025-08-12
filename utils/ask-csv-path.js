@@ -1,3 +1,7 @@
+import fs from "fs";
+import path from "path";
+import readline from "readline-sync";
+
 export function askCsvPath() {
   const files = fs.readdirSync(process.cwd()).filter((f) => f.endsWith(".csv"));
 

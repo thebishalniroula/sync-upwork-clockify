@@ -1,9 +1,18 @@
+import axios from "axios";
+import { parse } from "csv-parse/sync";
+import { DateTime } from "luxon";
+import { headers } from "../headers.js";
+import fs from "fs";
+
 export async function uploadEntries(workspaceId, projectId, csvPath) {
   const BASE_URL = `https://api.clockify.me/api/v1/workspaces/${workspaceId}/time-entries`;
-  const records = parse(csv, {
+  const csvContent = fs.readFileSync(csvPath, "utf-8");
+  const records = parse(csvContent, {
     columns: true,
     skip_empty_lines: true,
   });
+
+  console.log(records);
 
   for (const entry of records) {
     const date = entry.Date;
